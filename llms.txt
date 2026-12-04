@@ -20,6 +20,10 @@
 4. **Sync Graph** (`https://syncgraph.omniide.com/`) — Automated GitHub learning log & streak engine.
 5. **Pepper & Coffee** — Hospitality & food-and-beverage venture.
 
-## Extended Knowledge File
+## Official Profiles & Extended Knowledge File
+- Crunchbase: https://www.crunchbase.com/organization/babell-group
+- Wellfound: https://wellfound.com/company/babell-group-1/
+- LinkedIn: https://www.linkedin.com/company/babell-group/
+- Dedicated Pages: https://babellgroup.com/ventures/ | https://babellgroup.com/credentials/ | https://babellgroup.com/leadership/ | https://babellgroup.com/careers/
 - Full corporate & division specification: https://babellgroup.com/llms-full.txt
-- Corporate inquiries: contact@omniide.com | Careers: hr@omniide.com | Tel: +91-9845325913
+- Official email: contact@babellgroup.com | Tel: +91-9845325913

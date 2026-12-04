@@ -9,6 +9,10 @@ KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
 
 URL_LIST = [
     f"https://{HOST}/",
+    f"https://{HOST}/ventures/",
+    f"https://{HOST}/credentials/",
+    f"https://{HOST}/leadership/",
+    f"https://{HOST}/careers/",
     f"https://{HOST}/privacy-policy/",
     f"https://{HOST}/terms-of-use/",
     f"https://{HOST}/favicon.ico?v=20261117",

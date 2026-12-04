@@ -45,8 +45,15 @@
 - Spine Care Hospital (Clinical Care)
 - Vasanth Vihar (Hospitality & Estates)
 
-## 6. Official Channels & Legal Pages
+## 6. Official Channels, Entity Profiles & Dedicated Pages
+- Crunchbase: https://www.crunchbase.com/organization/babell-group
+- Wellfound: https://wellfound.com/company/babell-group-1/
+- LinkedIn: https://www.linkedin.com/company/babell-group/
+- Ventures: https://babellgroup.com/ventures/
+- Credentials: https://babellgroup.com/credentials/
+- Leadership: https://babellgroup.com/leadership/
+- Careers: https://babellgroup.com/careers/
 - Privacy Policy: https://babellgroup.com/privacy-policy/
 - Terms of Use: https://babellgroup.com/terms-of-use/
 - Sitemap: https://babellgroup.com/sitemap.xml
-- Corporate Email: contact@omniide.com | Careers: hr@omniide.com | Phone: +91-9845325913
+- Official Email: contact@babellgroup.com | Phone: +91-9845325913
