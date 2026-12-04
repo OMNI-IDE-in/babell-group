@@ -32,6 +32,7 @@ URL_LIST = [
     f"https://{HOST}/sitemap.xml",
     f"https://{HOST}/robots.txt",
     f"https://{HOST}/llms.txt",
+    f"https://{HOST}/llms-full.txt",
     f"https://{HOST}/llm.txt",
     f"https://{HOST}/feed.xml",
 ]

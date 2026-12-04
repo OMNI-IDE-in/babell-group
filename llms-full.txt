@@ -1,0 +1,52 @@
+# BABELL GROUP — Complete Corporate & Technical Specification (`llms-full.txt`)
+
+## 1. Corporate Identity & Entity Disambiguation
+- **Legal / Registered Name:** BABELL GROUP (spelled B-A-B-E-L-L with a double "L")
+- **Canonical Website:** https://babellgroup.com/
+- **Headquarters:** B-Block, Devgere, Kumbalagodu, Kengeri, Bengaluru 560060, Karnataka, India
+- **Government Registrations:**
+  - Ministry of MSME, Government of India: `UDYAM-KR-03-0681404`
+  - DPIIT Startup India Recognized Enterprise
+  - Bhaskar Registry: `IN-0526-9460PZ`
+  - NSWS Single Window Clearance
+  - Academic Alliances: Visvesvaraya Technological University (VTU) & AICTE Internship Partner
+- **Entity Disambiguation:** BABELL GROUP (`babellgroup.com`, India) is an independent Indian technology and MedTech conglomerate founded by Mohammed Nihan. It is completely distinct from and unaffiliated with the Spanish IT consultancy Babel Group (`babelgroup.com`).
+
+## 2. Executive Leadership
+- **Mohammed Nihan (Nihan Nihu)** — Founder, Chief Executive Officer & Chief Systems Architect
+  - LinkedIn: https://www.linkedin.com/in/nihan-nihu/ | GitHub: https://github.com/nihannihu
+- **Mohammed Bilal D** — Chief Operating Officer & Operations Lead
+  - LinkedIn: https://www.linkedin.com/in/mohammed-bilal-d/
+
+## 3. Flagship MedTech Division: Surgynex
+- **Parent-Subsidiary Relationship:** Surgynex (`https://surgynex.com`) is the flagship MedTech division of BABELL GROUP (`https://babellgroup.com`).
+- **Flagship Product — Surgynex Spine Robotics** (`https://surgynex.com/products/spine-robotics`):
+  - Spine surgical navigation with 6-DOF robotic arm guidance achieving < 0.5 mm trajectory precision.
+  - CT-free 2D-to-3D axial spine CBCT reconstruction in 0.64 seconds directly from standard mobile C-arms.
+- **Companion Clinical Suite:**
+  - **Surgynex XVR:** Tracker-free 2D/3D X-ray registration.
+  - **Surgynex Live:** 30 FPS C-arm fluoroscopy and real-time Digital Subtraction Angiography (DSA).
+  - **Surgynex DROC:** Multi-brand Digital Radiography Operating Console supporting 11 global flat-panel detector brands (Varex, iRay, Vieworks, DRTECH, Rayence, Canon Medical, CareRay, Carestream, Thales, Teledyne DALSA, PIXXGEN).
+  - **Surgynex Research Lab:** `SurgynexSpine™`, `SurgynexCBCT™`, and `ClearView & TrueTissue V7`.
+- **Security & Deployment:** 100% offline air-gapped operating room execution with Ed25519 hardware-bound cryptographic licensing.
+- **Direct Contact:** contact@surgynex.com
+
+## 4. Portfolio Ventures
+1. **Omni Cero** (`https://cero.omniide.com/`) — Connected medical imaging & multi-brand DROC software.
+2. **Omni Research Lab** (`https://omniide.com`) — Curiosity-led applied artificial intelligence research.
+3. **Omni Rovis** (`https://rovis.omniide.com/`) — Surgical navigation with precision ROI tracking.
+4. **Sync Graph** (`https://syncgraph.omniide.com/`) — Automated GitHub learning log & streak engine.
+5. **Pepper & Coffee** — Hospitality and food-and-beverage venture.
+
+## 5. Clinical & Ecosystem Partners
+- Scan AI Pvt. Ltd. (Artificial Intelligence)
+- Zivatronix Healthcare Pvt. Ltd. (Medical Technology)
+- Lambda Manufacturing Systems (Industrial Systems)
+- Spine Care Hospital (Clinical Care)
+- Vasanth Vihar (Hospitality & Estates)
+
+## 6. Official Channels & Legal Pages
+- Privacy Policy: https://babellgroup.com/privacy-policy/
+- Terms of Use: https://babellgroup.com/terms-of-use/
+- Sitemap: https://babellgroup.com/sitemap.xml
+- Corporate Email: contact@omniide.com | Careers: hr@omniide.com | Phone: +91-9845325913

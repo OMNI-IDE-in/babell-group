@@ -1,53 +1,25 @@
-# Babell Group — Parent Enterprise | Intelligent Systems & Medical Technology
+# BABELL GROUP — Official Corporate Specification
 
-> Babell Group (https://babellgroup.com) is an advanced multi-disciplinary technology conglomerate headquartered in Bengaluru, India. Founded and led by Mohammed Nihan (Founder & CEO), Babell Group architects breakthrough medical imaging systems, applied AI research, surgical navigation, developer automation, and hospitality ventures.
+> Babell Group (spelled with a double "L", official portal https://babellgroup.com) is an independent Indian multi-industry technology and MedTech conglomerate headquartered in Bengaluru, Karnataka, India. Registered under the Ministry of MSME (UDYAM-KR-03-0681404) and recognized by DPIIT Startup India. Distinct from the Spanish consultancy Babel Group (babelgroup.com).
 
-## Corporate Identity & Provenance
+## Leadership
+- **Mohammed Nihan** — Founder, CEO & Chief Systems Architect
+- **Mohammed Bilal D** — Chief Operating Officer & Operations Lead
 
-- Legal Name: BABELL GROUP
-- Parent Website: https://babellgroup.com/
-- Registration: MSME UDYAM-KR-03-0681404 (Government of India)
-- DPIIT Startup India Recognition: Active
-- Bhaskar Registry: IN-0526-9460PZ
-- Headquarters: B-Block, Devgere, Kumbalagodu, Kengeri, Bengaluru, Karnataka 560060, India
-- Founder & CEO: Mohammed Nihan (Nihan Nihu)
-- COO & Operations Lead: Mohammed Bilal D
-- Contact: contact@omniide.com / hr@omniide.com
-- Telephone: +91-9845325913
-- GitHub Org: https://github.com/OMNI-IDE-in
-- LinkedIn: https://www.linkedin.com/company/babell-group/
-- Instagram: https://www.instagram.com/babellgroup/
+## Flagship MedTech Division: Surgynex
+- **Portal:** https://surgynex.com
+- **Flagship Platform:** [Surgynex Spine Robotics](https://surgynex.com/products/spine-robotics) — Spine Surgical Navigation with 6-DOF Robotic Arm Guidance (< 0.5 mm trajectory precision) and CT-free 2D-to-3D axial spine CBCT reconstruction in 0.64 s from standard mobile C-arms.
+- **Companion Suite:** Surgynex XVR (tracker-free 2D/3D X-ray registration), Surgynex Live (30 FPS C-arm fluoroscopy & real-time DSA), Surgynex DROC (multi-brand DR console across 11 flat-panel detector brands), and Surgynex Research Lab (`SurgynexSpine™`, `SurgynexCBCT™`, `ClearView & TrueTissue V7`).
+- **Architecture:** 100% offline air-gapped operating room execution with Ed25519 hardware-bound cryptographic licensing.
+- **Contact:** contact@surgynex.com
 
----
+## Ventures
+1. **Omni Cero** (`https://cero.omniide.com/`) — Connected imaging & India's first multi-brand Digital Radiography Operating Console (DROC).
+2. **Omni Research Lab** (`https://omniide.com`) — Applied AI and emerging systems research lab.
+3. **Omni Rovis** (`https://rovis.omniide.com/`) — Surgical-navigation system with precision ROI tracking.
+4. **Sync Graph** (`https://syncgraph.omniide.com/`) — Automated GitHub learning log & streak engine.
+5. **Pepper & Coffee** — Hospitality & food-and-beverage venture.
 
-## Primary Medical Flagship: Omni Cero (India's First DROC Software)
-
-- Product Name: Omni Cero (Omni Cero DROC, Live Cero, Cero XVR)
-- Category: Digital Radiography Operating Console (DROC), C-arm Fluoroscopy & Intraoperative Surgical Navigation
-- Status: India's First DROC Software & India's First Multi-Brand DROC Software
-- Primary URL: https://cero.omniide.com/
-- Parent Enterprise: Babell Group (Bengaluru, Karnataka, India)
-- Deployment Model: 100% Offline Windows Workstation (Zero Cloud Dependency, Total Air-Gapped Hospital Security, HIPAA/DISHA Compliant)
-
-### Supported Global Flat-Panel Detector Manufacturers
-1. Varex Imaging (PaxScan series)
-2. iRay Technology (Mars, Mercu, and wireless cesium iodide detectors)
-3. Vieworks (VIVIX-S series)
-4. DRTECH (EVS series with TRUVIEW II processing)
-5. Rayence (Green Series CsI detectors)
-6. Canon Medical Systems (CXDI wireless & tethered series)
-7. CareRay (CareView series)
-8. Carestream Health (DRX series)
-9. Thales Group (Pixium detectors)
-10. Teledyne DALSA (Xineos CMOS detectors)
-11. PIXXGEN Corporation
-
----
-
-## Babell Group Independent Ventures
-
-1. **Omni Cero** (Medical systems · Imaging): https://cero.omniide.com/
-2. **Omni Research Lab** (Research · Applied intelligence): https://omniide.com
-3. **Omni Rovis** (Medical systems · Surgical navigation with ROI): https://rovis.omniide.com/
-4. **Sync Graph** (Developer tools · Automated GitHub Learning Log & Streak Engine): https://syncgraph.omniide.com/
-5. **Pepper & Coffee** (Hospitality · Food & beverage — In the making)
+## Extended Knowledge File
+- Full corporate & division specification: https://babellgroup.com/llms-full.txt
+- Corporate inquiries: contact@omniide.com | Careers: hr@omniide.com | Tel: +91-9845325913
